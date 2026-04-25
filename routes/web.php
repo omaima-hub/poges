@@ -5,6 +5,9 @@ use App\Http\Controllers\FournisseurController;
 use App\Http\Controllers\CommandeController;
 use App\Http\Controllers\VenteController;
 use Illuminate\Support\Facades\Route;
+Route::get('/', function () {
+    return "Laravel خدام 👍";
+});
 
 Route::get('/', function () {
     return redirect('/login');
